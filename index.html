@@ -7,13 +7,12 @@
 </head>
 <body>
     <h1>Hello World!!!</h1>
-    <!-- 使用CDN -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/lunar-javascript/1.7.5/lunar.min.js"></script>
+    <script src="tyme/tyme.js"></script>
     <script>
-      console.log(Lunar.fromDate(new Date()).toFullString());
-      console.log(Solar.fromYmd(2026, 10, 16).toFullString());
-
-      console.log(HolidayUtil.getHoliday(2026, 10, 16) + '');
+        // 农历年名称
+        const lunarYear: LunarYear = LunarYear.fromYear(2023);
+        // 农历癸卯年（依据国家标准《农历的编算和颁行》GB/T 33661-2017，农历年有2种命名方法：干支纪年法和生肖纪年法，这里默认采用干支纪年法。）
+        const name: string = lunarYear.getName();
     </script>
 </body>
 </html>

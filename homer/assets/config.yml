@@ -2,81 +2,76 @@
 # Homepage configuration
 # See https://fontawesome.com/search for icons options
 
-title: "Demo dashboard"
+title: "G540b dashboard"
 subtitle: "Homer"
-logo: "logo.png"
+# logo: "logo.png"
+icon: "fa fa-rss" # Optional icon
 # icon: "fas fa-skull-crossbones" # Optional icon
 
 header: true
-footer: '<p>Created with <span class="has-text-danger">❤️</span> with <a href="https://bulma.io/">bulma</a>, <a href="https://vuejs.org/">vuejs</a> & <a href="https://fontawesome.com/">font awesome</a> // Fork me on <a href="https://github.com/homer-dashboard/homer"><i class="fab fa-github-alt"></i></a></p>' # set false if you want to hide it.
+# footer: '<p>Created with <span class="has-text-danger">❤️</span> with <a href="https://bulma.io/">bulma</a>, <a href="https://vuejs.org/">vuejs</a> & <a href="https://fontawesome.com/">font awesome</a> // Fork me on <a href="https://github.com/homer-dashboard/homer"><i class="fab fa-github-alt"></i></a></p>' # set false if you want to hide it.
+footer: false
+
+# Will load Dracula theme.
+stylesheet:
+  - 'assets/dracula.css'
 
 # Optional theme customization
 theme: default
 
-# Optional theme customization (color overrrides)
-# overrrides can also be done using CSS vars 
-colors:
-  light:
-    highlight-primary: "#3367d6"
-    highlight-secondary: "#4285f4"
-    highlight-hover: "#5a95f5"
-    background: "#f5f5f5"
-    card-background: "#ffffff"
-    text: "#363636"
-    text-header: "#ffffff"
-    text-title: "#303030"
-    text-subtitle: "#424242"
-    card-shadow: rgba(0, 0, 0, 0.1)
-    link: "#3273dc"
-    link-hover: "#363636"
-  dark:
-    highlight-primary: "#3367d6"
-    highlight-secondary: "#4285f4"
-    highlight-hover: "#5a95f5"
-    background: "#131313"
-    card-background: "#2b2b2b"
-    text: "#eaeaea"
-    text-header: "#ffffff"
-    text-title: "#fafafa"
-    text-subtitle: "#f5f5f5"
-    card-shadow: rgba(0, 0, 0, 0.4)
-    link: "#3273dc"
-    link-hover: "#ffdd57"
+columns: "3"
+
+defaults:
+  layout: list
 
 # Optional message
 message:
-  #url: https://b4bz.io
   style: "is-dark" # See https://bulma.io/documentation/components/message/#colors for styling options.
-  title: "Demo !"
-  icon: "fa fa-grin"
-  content: "This is a dummy homepage demo. <br /> Find more information on <a href='https://github.com/homer-dashboard/homer'>github.com/homer-dashboard/homer</a>"
+  title: "👋 Welcome!"
+  content: "Homer is a dead simple static HOMepage for your servER (or anything else) to keep your services and favorite links on hand, based on a simple yaml configuration file.<br /> Learn more at <a href='https://github.com/homer-dashboard/homer'>github.com/homer-dashboard/homer</a>"
 
 # Optional navbar
 # links: [] # Allows for navbar (dark mode, layout, and search) without any links
 links:
-  - name: "Contribute"
+  - name: "Github Release Urls"
+    icon: "fab fa-github"
+    url: "https://G540b.github.io/github_release.html"
+    target: "_blank" 
+  - name: "Notemod"
+    icon: "fa fa-sticky-note"
+    url: "https://G540b.github.io/notemod.html"
+    target: "_blank" 
+  - name: "WebStack"
+    icon: "fa fa-search"
+    url: "https://G540b.github.io/webstack/index.html"
+    target: "_blank" 
+  - name: "Mail.ru"
+    icon: "fa fa-search"
+    url: "https://mail.ru"
+    target: "_blank" 
+  - name: "Contribute!"
     icon: "fab fa-github"
     url: "https://github.com/homer-dashboard/homer"
     target: "_blank" # optional html a tag target attribute
-  - name: "Wiki"
+  - name: "Documentation"
     icon: "fas fa-book"
-    url: "https://www.wikipedia.org/"
+    url: "https://github.com/homer-dashboard/homer/blob/main/README.md#table-of-contents"
   # this will link to a second homer page that will load config from additional-page.yml and keep default config values as in config.yml file
   # see url field and assets/additional-page.yml.dist used in this example:
-  #- name: "another page!"
-  #  icon: "fas fa-file-alt"
-  #  url: "#additional-page" 
-
-
-# Optional: enable periodic refresh for all smart cards that implements it (unless overriden at service configuration level).
-updateIntervalMs: 30000 # interval in milliseconds, minimum is 1000 (1s). Remove or set to 0 to disable. Can be overriden at service level. (default disabled)
+  - name: "another page!"
+    icon: "fas fa-file-alt"
+    url: "#additional-page" 
+  - name: "G540b page!"
+    icon: "fas fa-file-alt"
+    url: "#G540b" 
+    # url: "#additional-page" 
 
 # Services
 # First level array represent a group.
 # Leave only a "items" key if not using group (group name, icon & tagstyle are optional, section separation will not be displayed).
 services:
-  - name: "Applications"
-    icon: "fas fa-cloud"
+  - name: "Try Homer"
+    icon: "fa-solid fa-arrow-right"
     items:
       - name: "Get started"
         icon: "fa-solid fa-download"
@@ -100,6 +95,86 @@ services:
         url: "https://github.com/homer-dashboard/homer/blob/main/docs/customservices.md"
       - name: "Dashboard icons"
         icon: "fa-solid fa-icons"
-        subtitle: "Dashboard icons"
         tag: "setup"
-        url: "https://github.com/walkxcode/dashboard-icons"
+        url: ""
+        quick:
+          - name: "selfh.st"
+            url: "https://selfh.st/icons/"
+            icon: "fa-solid fa-arrow-up-right-from-square"
+            target: "_blank"
+          - name: "homarr-labs"
+            url: "https://github.com/homarr-labs/dashboard-icons"
+            icon: "fa-solid fa-arrow-up-right-from-square"
+            target: "_blank"
+      - name: "Buy me a coffee!"
+        subtitle: "Sponsor this project"
+        icon: "fa-solid fa-mug-hot"
+        url: "https://www.buymeacoffee.com/bastien"
+  - name: "Smart cards showcase"
+    icon: "fa-solid fa-brain"
+    class: "highlight-purple"
+    items: 
+      - name: "Octoprint"
+        logo: "https://cdn-icons-png.flaticon.com/512/3112/3112529.png"
+        apikey: "xxxxxxxxxxxx"
+        endpoint: "/dummy-data/octoprint"
+        type: "OctoPrint"
+      - name: "Pi-hole"
+        logo: "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/pi-hole.png"
+        url: "https://pi-hole.net/"
+        endpoint: "/dummy-data/pihole"
+        type: "PiHole"
+      - name: "Proxmox - Node1"
+        logo: "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/proxmox.png"
+        type: "Proxmox"
+        tag: "sys"
+        url: "https://www.proxmox.com/en/"
+        endpoint: "/dummy-data/proxmox"
+        node: "node1"
+        warning_value: 50
+        danger_value: 80
+        api_token: "xxxxxxxxxxxx"
+      - name: "PeaNUT"
+        logo: "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons@master/png/peanut.png"
+        url: "https://github.com/Brandawg93/PeaNUT"
+        endpoint: "/dummy-data/peanut"
+        type: "PeaNUT"
+        device: "ups"
+      - name: "Memos"
+        logo: "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/memos.png"
+        url: "https://usememos.com/"
+        endpoint: "/dummy-data/memos"
+        type: "Memos"
+      - name: "Beszel"
+        logo: "https://cdn.jsdelivr.net/gh/walkxcode/dashboard-icons/png/beszel.png"
+        url: "https://beszel.dev/"
+        endpoint: "/dummy-data/beszel"
+        type: "Beszel"
+      - name: "Weather"
+        location: "Lille"
+        apikey: "xxxxxxxxxxxx" # insert your own API key here. Request one from https://openweathermap.org/api.
+        units: "metric"
+        endpoint: "/dummy-data/openweather/weather"
+        type: "OpenWeather"
+  - name: "Resources"
+    icon: "fa-regular fa-bookmark"
+    class: highlight-inverted
+    items:
+      - name: "Selfhosted community"
+        icon: "fa-brands fa-reddit-alien"
+        tag: "community"
+        url: ""
+        quick:
+          - name: "r/selfhosted"
+            url: "https://www.reddit.com/r/selfhosted/"
+            icon: "fa-solid fa-arrow-up-right-from-square"
+            target: "_blank"
+          - name: "c/selfhosted"
+            url: "https://lemmy.world/c/selfhosted"
+            icon: "fa-solid fa-arrow-up-right-from-square"
+            target: "_blank"
+      - name: "Awesome selfhosted"
+        icon: "fa-solid fa-star"
+        subtitle: "Another application"
+        tag: "awesome-list"
+        url: "https://github.com/awesome-selfhosted/awesome-selfhosted"
